@@ -1,0 +1,29 @@
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import java.time.LocalDate;
+import javax.swing.Timer;
+
+public Anmition() {
+   initComponents();
+    Timer flash = new Timer (500,new ActionListener(){
+boolen visible = true;
+@Override
+public void actionPerformed(ActionEvent e) {
+mesege.setVisible(visible);
+visible = !visible;
+
+
+}
+});
+flash.start();
+}
+
+
+
+public static void main(String args[]) {
+*/set
+LocalDate today = LocalDate.now();
+if (today.getMonthValue() ! =1) {
+System.out.print("");
+return;
+}
